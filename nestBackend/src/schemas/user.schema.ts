@@ -21,6 +21,9 @@ export class User{
     @Prop()
     challenges: Challenges[];
 
+    @Prop({default: false})
+    isCreator: boolean
+
 }
 
 export const UserSchema = SchemaFactory.createForClass(User);
